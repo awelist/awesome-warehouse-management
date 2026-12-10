@@ -59,6 +59,7 @@ Technologies for tracking assets, shipments, and warehouse conditions.
 - [Zebra Technologies](https://www.zebra.com/) — RFID, barcode, and tracking solutions for warehouse operations.
 - [Honeywell Warehouse Solutions](https://automation.honeywell.com/) — Automation and tracking technologies for warehouses.
 - [Samsara](https://www.samsara.com/) — IoT platform for tracking assets and operations.
+- [UPS/FedEx Surcharge Effective-Date Checker](https://cincinnatus-management.github.io/ups-surcharge-audit/) — Free, client-side tool to flag possible surcharge overcharges on UPS/FedEx invoices by comparing line items against published Daily Rate schedules.
 
 ## Analytics & Optimization
 
