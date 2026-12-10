@@ -51,6 +51,7 @@ Platforms for managing order processing, shipping, and fulfillment workflows.
 - [ShipBob](https://www.shipbob.com/) — Fulfillment platform for e-commerce businesses.
 - [ShipStation](https://www.shipstation.com/) — Shipping and order management platform.
 - [Flexport](https://www.flexport.com/) — Logistics and supply chain platform with fulfillment capabilities.
+- [UPS/FedEx Surcharge Effective-Date Checker](https://cincinnatus-management.github.io/ups-surcharge-audit/) — Free client-side tool to flag possible surcharge overcharges on UPS/FedEx invoices by comparing each line item against the published Daily Rate schedule in effect on the ship date.
 
 ## IoT & Tracking
 
