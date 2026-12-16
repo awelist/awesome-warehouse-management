@@ -59,6 +59,7 @@ Technologies for tracking assets, shipments, and warehouse conditions.
 - [Zebra Technologies](https://www.zebra.com/) — RFID, barcode, and tracking solutions for warehouse operations.
 - [Honeywell Warehouse Solutions](https://automation.honeywell.com/) — Automation and tracking technologies for warehouses.
 - [Samsara](https://www.samsara.com/) — IoT platform for tracking assets and operations.
+- [GS1 Barcode Generator](https://gs1barcodegenerator.com/itf-14-barcode-generator) — Browser-based ITF-14 outer-carton, SSCC-18 pallet, and GS1-128 barcode generator with Modulo-10 check-digit validation and 10X quiet-zone specs.
 
 ## Analytics & Optimization
 
