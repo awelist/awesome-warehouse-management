@@ -51,6 +51,7 @@ Platforms for managing order processing, shipping, and fulfillment workflows.
 - [ShipBob](https://www.shipbob.com/) — Fulfillment platform for e-commerce businesses.
 - [ShipStation](https://www.shipstation.com/) — Shipping and order management platform.
 - [Flexport](https://www.flexport.com/) — Logistics and supply chain platform with fulfillment capabilities.
+- [Order Check](https://github.com/Lz020316/order-check) — Offline tool for comparing order and shipment CSV files by order number and SKU across split shipments.
 
 ## IoT & Tracking
 
