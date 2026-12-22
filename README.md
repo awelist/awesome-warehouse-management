@@ -35,6 +35,7 @@ Tools for tracking stock levels, movements, and inventory optimization.
 - [Zoho Inventory](https://www.zoho.com/inventory/) — Inventory management software for small and growing businesses.
 - [inFlow Inventory](https://www.inflowinventory.com/) — Inventory tracking and order management platform.
 - [TradeGecko (QuickBooks Commerce)](https://quickbooks.intuit.com/global/commerce/) — Inventory and order management platform.
+- [logiciel-gestion-de-stock.fr](https://logiciel-gestion-de-stock.fr/) — Online stock tracking for small businesses: entries, exits, inventories, per-product low-stock alerts and continuous stock valuation, with a free plan limited in number of products.
 
 ## Automation & Robotics
 
